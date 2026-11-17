@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emmadle</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <h1 id="game-heading">Emmadle</h1>
+    <h2>
+        <span id="round"></span>
+        <span id="score" hidden></span>
+        <p><span id="share-score" hidden></span></p>
+        <p><button id="copy-button" hidden>Copy Score!</button></p>
+    </h2>
+    <div class="row">
+        <div class="column">
+            <div class="card" id="a-card">
+                <h3>
+                    <span id="a-title"></span>, <span id="a-year"></span>
+                </h3>
+                    <img id="a-poster" alt="Poster for the first movie">
+                    <p>Watched: <span id="a-date"></span></p>
+                    <span id="a-rewatch" hidden>Rewatch</span>
+                    <p id="a-review"></p>
+                    <p id="a-rating" hidden></p>
+                    <button id="a-button">This One!</button>
+            </div>
+        </div>
+        <div class="column">
+            <div class="card" id="b-card">
+                <h3>
+                    <span id="b-title"></span>, <span id="b-year"></span> 
+                </h3>
+                    <img id="b-poster" alt="Poster for the second movie">
+                    <p>Watched: <span id="b-date"></span> </p>
+                    <span id="b-rewatch" hidden>Rewatch</span>
+                    <p id="b-review"></p>
+                    <p id="b-rating" hidden></p>
+                    <button id="b-button">No This One!</button>
+            </div>
+        </div>
+    </div>
+    <p><button id="next-button" hidden>Next Round!</button></p>
+    <p id="message"></p>
+    <p>Images courtesy of TMDB, Emmadle is not endorsed or certified by TMBD <br><img width=100 height=50 src="https://www.themoviedb.org/assets/v4/logos/v2/blue_square_1-5bdc75aaebeb75dc7ae79426ddd9be3b2be1e342510f8202baf6bffa71d7f5c4.svg"></p>
+    <script src="game.js"></script>
+</body>
+</html>
