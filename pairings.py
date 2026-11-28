@@ -6,7 +6,7 @@ reviews = json.load(open("reviews.json", encoding="utf-8"))
 roundsPerDay = 5
 
 # Shuffle the Reviews
-random.seed(35)
+random.seed(335)
 result = random.shuffle(reviews)
 
 # Make Pairs
@@ -29,7 +29,7 @@ while len(pairArray) >= roundsPerDay:
 #    print(str(a[0]["reviewID"]) + " " + str(a[1]["reviewID"]) + " " + str(b[0]["reviewID"]) + " " + str(b[1]["reviewID"]) + " " + str(c[0]["reviewID"]) + " " + str(c[1]["reviewID"]))
 # Assign Days
 dateArray = []
-startDate = datetime(2026,10,16)
+startDate = datetime(2027,11,28)
 for x in range(len(dayArray)):
     dateArray.append(str(startDate + timedelta(days=x)).split()[0])
     #print(str(startDate + timedelta(days=x)).split()[0])
