@@ -1,13 +1,11 @@
 import argparse
 import csv
 import json
-import random
 import re
 import os
 from dotenv import load_dotenv
 from requests import session
 import requests
-from datetime import date, timedelta
 
 # Which date to show players. Use "Watched Date" to show when you watched it.
 DATE_COLUMN = "Watched Date"
@@ -57,12 +55,7 @@ def load_reviews(path, min_chars):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("csv", help="path to reviews.csv from your Letterboxd export")
-    p.add_argument("--start", default=date.today().isoformat(), help="first puzzle date, YYYY-MM-DD")
-    p.add_argument("--days", type=int, default=365, help="max number of daily puzzles")
     p.add_argument("--min-chars", type=int, default=5, help="skip reviews shorter than this")
-    p.add_argument("--seed", type=int, default=3355, help="change for a different shuffle")
-    p.add_argument("--append", metavar="PUZZLES_JSON",
-                   help="existing puzzles.json: keep it as is, add new days after its last day")
     args = p.parse_args()
 
     reviews = load_reviews(args.csv, args.min_chars)
